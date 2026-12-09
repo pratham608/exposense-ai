@@ -1,0 +1,5 @@
+﻿__pycache__/
+*.pyc
+.env
+data/exposenseai.db
+.streamlit/secrets.toml

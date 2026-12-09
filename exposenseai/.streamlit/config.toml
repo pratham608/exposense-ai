@@ -1,0 +1,10 @@
+# Streamlit settings used when the app is started from the project folder.
+[server]
+headless = true                  # do not try to open a browser (needed on servers)
+enableXsrfProtection = true      # protects forms against cross-site request forgery
+
+[browser]
+gatherUsageStats = false         # no usage statistics are sent
+
+[client]
+toolbarMode = "viewer"           # hides developer menu items from customers
